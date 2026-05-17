@@ -1,5 +1,3 @@
-# selenium-bing-test
-使用 Python + Selenium 对 Bing 搜索进行自动化测试
 ## Bing 搜索功能自动化测试
 
 ### 项目描述
